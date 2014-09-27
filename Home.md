@@ -6,6 +6,8 @@ Welcome to the dotfiles wiki!
 
 [refer2](wiki/refer)
 
+[more0](wiki/more)
+
 [more stuff](wiki/tmp/more)
 
 [more2 stuff](tmp/more)
