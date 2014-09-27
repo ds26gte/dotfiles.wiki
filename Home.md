@@ -7,3 +7,5 @@ Welcome to the dotfiles wiki!
 [more0](wiki/more)
 
 [more1](more)
+
+[external](http://evalwhen.com)
