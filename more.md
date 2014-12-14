@@ -1,3 +1,6 @@
+arkandis.tuxfamily.org/adffonts.html,
+fontsquirrel.com/fonts/eb-garamond.
+
 Dolor ea commodi error dignissimos a ipsa amet. Dolor hic sequi
 voluptatem sint soluta. Reprehenderit quia est nulla fuga et. Et
 excepturi voluptas architecto. Illum reiciendis rerum aut. Iusto
