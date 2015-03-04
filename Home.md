@@ -2,6 +2,8 @@ Welcome to the dotfiles wiki!
 
 -~-
 
+[refer3](wiki/refer3)
+
 [refer1](refer)
 
 =~=
