@@ -23,3 +23,7 @@ Welcome to the dotfiles wiki!
 ~-~
 
 [external](http://evalwhen.com)
+
+(*)
+
+[samp](wiki/samp)
