@@ -11,7 +11,7 @@ lakjdf  ckjadf
 alksdjf
 adflkj
 
-[verse]
+[%hardbreaks]
 roses are red
 violets are blue
 most poems rhyme
