@@ -1,5 +1,5 @@
-Welcome to the dotfiles wiki!
+= Welcome to the dotfiles wiki!
 
--~-
+[one](wiki/one)
 
-[refer4](wiki/refer4)
+[two](wiki/two)
