@@ -1,6 +1,7 @@
 = aldjkf
+:icons: font
 
-New
+New icon:coffee[]
 
 lakjdf
 
@@ -18,12 +19,12 @@ adflkj
 roses are red
 violets are blue
 most poems rhyme
-this one doesn't
+this one doesn’t
 
 roses are red +
 violets are blue +
 most poems rhyme +
-this one doesn't +
+this one doesn’t +
 
 next paragraph.  Officia architecto maxime id quasi quae
 doloribus non. Doloremque atque consequuntur aspernatur qui quam
