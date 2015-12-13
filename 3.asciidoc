@@ -46,7 +46,7 @@ will visibly lose its patience.
 The complete documentation for tex2page is included in the
 tex2page distribution, and may also be viewed on the Web at
 
-     http://ds26gte.github.io/tex2page/index.html
+-      http://ds26gte.github.io/tex2page/index.html
 
 == SEARCH PATH FOR TeX FILES
 
